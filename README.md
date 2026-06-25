@@ -10,6 +10,14 @@ Cookie idle:
 
 ![idle preview](previews/idle.gif)
 
+Personality-enhanced waiting:
+
+![waiting preview](previews/waiting.gif)
+
+Tiny collapse on failure:
+
+![failed preview](previews/failed.gif)
+
 Cookie idle strip:
 
 ![cookie idle strip](assets/cookie-idle-strip-preview.png)
@@ -48,11 +56,11 @@ Gugu Gaga uses the standard Codex pet atlas contract:
 - `running-right`: rightward drag movement.
 - `running-left`: leftward drag movement.
 - `waving`: greeting.
-- `jumping`: playful jump.
-- `failed`: blocked or failed reaction.
-- `waiting`: waiting for approval, help, or input.
-- `running`: focused task processing.
-- `review`: reviewing output.
+- `jumping`: bouncy hop with hood and paperclip charm motion.
+- `failed`: blocked reaction that droops into a tiny face-down collapse.
+- `waiting`: expectant asking pose with hopeful eyes and charm swing.
+- `running`: focused task processing loop with determined expression.
+- `review`: careful review loop with head tilt and paperclip-pointer attitude.
 
 Specs:
 
@@ -71,7 +79,9 @@ Specs:
 |   |-- contact-sheet.png
 |   |-- cookie-idle-strip-preview.png
 |   |-- identity-reference.png
-|   `-- idle-refresh-strip-preview.png
+|   |-- idle-refresh-strip-preview.png
+|   |-- review.json
+|   `-- validation.json
 |-- previews/
 |   `-- *.gif
 |-- scripts/

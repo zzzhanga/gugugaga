@@ -9,11 +9,11 @@ The default `spritesheet.webp` now uses:
 - `idle`: real cookie-eating loop.
 - `running-right` / `running-left`: directional drag.
 - `waving`: greeting.
-- `jumping`: playful jump.
-- `failed`: blocked or failed reaction.
-- `waiting`: waiting for user input.
+- `jumping`: bouncy hop with hood and paperclip charm motion.
+- `failed`: blocked reaction that droops into a tiny face-down collapse.
+- `waiting`: expectant asking pose with hopeful eyes.
 - `running`: focused task processing.
-- `review`: reviewing output.
+- `review`: careful review with head tilt and paperclip-pointer attitude.
 
 ## Planned Optional Packs
 
